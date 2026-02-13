@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/normalize.css">
+    <link href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+    <title>Store</title>
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html">
+            <img class="header__logo" src="img/logo.png" alt="logotipo">
+        </a>
+    </header>
+    <nav class="navegacion">
+        <a class="navegacion__enlace" href="index.html">Tienda</a>
+        <a class="navegacion__enlace navegacion__enlace--activo" href="">Nosotros</a>
+    </nav>
+    <main class="contenedor">
+        <h1>ReactJS</h1>
+        <div class="camisa">
+            <img class="camisa__img" src="img/2.jpg" alt="Imagen del producto">
+
+            <div class="camisa__contenido">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio officiis praesentium, doloribus
+                    incidunt velit eos id debitis repellat minima consequuntur soluta quis maxime sequi cum, possimus
+                    eveniet ea? Magni, impedit?</p>
+                    <form class="formulario">
+                        <select class="formulario__campo">
+                        <option disabled selected>--- Selecionar Opcion ---</option>
+                        <option>Small</option>
+                        <option>medium</option>
+                        <option>large</option>
+                        </select>
+                        <input class="formulario__campo" type="number" placeholder="Cantidad" min="1">
+                        <input class="formulario__submit" type="submit" value="Agregar al carrito">
+                    </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__texto">store - Todos los derechos reservados 2025</p>
+    </footer>
+</body>
+
+</html>
